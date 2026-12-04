@@ -49,7 +49,7 @@ joserfc==1.7.6
 keyring==25.7.0
 license-expression==30.4.4
 lxml==6.1.1
-lxml_html_clean==0.4.5
+lxml_html_clean==0.4.7
 markdown-it-py==4.2.0
 markdown2==2.5.5
 MarkupSafe==3.0.3
